@@ -26,7 +26,20 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    printf("Integer: %d\n", 10);
+    printf("Float: %f\n", 3.14);
+    printf("Character: %c\n", 'A');
+    printf("String: %s\n", "Hello C");
+
+    return 0;
+}
 # Output:
+<img width="1416" height="432" alt="image" src="https://github.com/user-attachments/assets/5e4250dc-258f-40f9-aba9-49f944614478" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +70,21 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+#define PI 3.14159
+
+int main()
+{
+    const int DAYS = 7;
+
+    printf("PI = %f\n", PI);
+    printf("DAYS = %d\n", DAYS);
+
+    return 0;
+}
 # Output:
+<img width="1702" height="470" alt="image" src="https://github.com/user-attachments/assets/5bff2baa-b87d-411e-8015-f5289a4a8dcd" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +108,25 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    float b = 3.14;
+    double c = 25.6789;
+    char d = 'A';
+
+    printf("Integer = %d\n", a);
+    printf("Float = %f\n", b);
+    printf("Double = %lf\n", c);
+    printf("Character = %c\n", d);
+
+    return 0;
+}
 # Output:
+<img width="1496" height="580" alt="image" src="https://github.com/user-attachments/assets/9ddde6bd-bf10-4a1d-a747-5e4d2827bff8" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,7 +165,38 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+
+    if (b != 0)
+    {
+        printf("Division = %d\n", a / b);
+        printf("Remainder = %d\n", a % b);
+    }
+
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left Shift = %d\n", a << b);
+    printf("Right Shift = %d\n", a >> b);
+    printf("NOT a = %d\n", ~a);
+    printf("NOT b = %d\n", ~b);
+
+    return 0;
+}
 # Output:
+<img width="1882" height="632" alt="image" src="https://github.com/user-attachments/assets/9b4f93d1-6abf-4ea4-9f65-d0ef5f6a5a63" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +241,33 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    char ch;
+    char *result;
+
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+
+    result = (ch >= '0' && ch <= '9') ? "Digit" :
+             ((ch >= 'A' && ch <= 'Z') ||
+              (ch >= 'a' && ch <= 'z')) ?
+             ((ch == 'a' || ch == 'e' || ch == 'i' ||
+               ch == 'o' || ch == 'u' ||
+               ch == 'A' || ch == 'E' || ch == 'I' ||
+               ch == 'O' || ch == 'U') ?
+              "Vowel" : "Consonant") :
+             "Special Symbol";
+
+    printf("%s\n", result);
+
+    return 0;
+}
 # Output:
+<img width="1890" height="655" alt="image" src="https://github.com/user-attachments/assets/36c1206f-c508-4858-9772-87d4d02728e2" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
