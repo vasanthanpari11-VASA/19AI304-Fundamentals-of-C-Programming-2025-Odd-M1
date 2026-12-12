@@ -4,7 +4,7 @@
 ## 2. Implementation of different categories of operators.
 # Ex.No:1
   Build a C program to demonstrate the usage of different types of literals: integer, float, character, and string.  
-# Date : 09/10/2026
+# Date : 09/10/2026https://github.com/vasanthanpari11-VASA/19AI304-Fundamentals-of-C-Programming-2025-Odd-M1/edit/main/README.md
 # Aim:
 To build a C program that prints integer, float,character, and string literals on the console using the printf() function.
 # Algorithm:
@@ -35,7 +35,7 @@ int main()
     printf("Character: %c\n", 'A');
     printf("String: %s\n", "Hello C");
 
-    return 0;
+  return 0;
 }
 # Output:
 <img width="1416" height="432" alt="image" src="https://github.com/user-attachments/assets/5e4250dc-258f-40f9-aba9-49f944614478" />
